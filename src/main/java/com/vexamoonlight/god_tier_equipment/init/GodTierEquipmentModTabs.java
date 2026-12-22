@@ -1,6 +1,3 @@
-/*
- *    MCreator note: This file will be REGENERATED on each build.
- */
 package com.vexamoonlight.god_tier_equipment.init;
 
 import net.neoforged.neoforge.registries.DeferredRegister;
@@ -72,7 +69,7 @@ public class GodTierEquipmentModTabs {
 			tabData.accept(GodTierEquipmentModItems.SCARLETITE_PICKAXE_TIER_6.get());
 			tabData.accept(GodTierEquipmentModItems.SCARLETITE_PICKAXE_TIER_7.get());
 		} else if (tabData.getTabKey() == CreativeModeTabs.INGREDIENTS) {
-			tabData.accept(GodTierEquipmentModBlocks.SCARLETITE_BLOCK.get().asItem());
+			tabData.accept(GodTierEquipmentModBlocks.SCARLETITE.get().asItem());
 			tabData.accept(GodTierEquipmentModItems.SCARLETITE_SWORD_HILT.get());
 			tabData.accept(GodTierEquipmentModItems.SCARLETITE_SWORD_BLADE.get());
 			tabData.accept(GodTierEquipmentModItems.SCARLETITE_INGOT.get());
@@ -82,7 +79,7 @@ public class GodTierEquipmentModTabs {
 			tabData.accept(GodTierEquipmentModItems.SCARLETITE_LEGGINGS_PATTERN.get());
 			tabData.accept(GodTierEquipmentModItems.SCARLETITE_HELMET_PATTERN.get());
 			tabData.accept(GodTierEquipmentModItems.SOME_BULLSHIT_CHUNK.get());
-			tabData.accept(GodTierEquipmentModBlocks.SOME_BULLSHIT_BLOCK.get().asItem());
+			tabData.accept(GodTierEquipmentModBlocks.SOME_BULLSHIT.get().asItem());
 			tabData.accept(GodTierEquipmentModItems.SCARLETITE_PICKAXE_TIER_1.get());
 			tabData.accept(GodTierEquipmentModItems.SCARLETITE_PICKAXE_TIER_2.get());
 			tabData.accept(GodTierEquipmentModItems.SCARLETITE_PICKAXE_TIER_3.get());
@@ -90,10 +87,10 @@ public class GodTierEquipmentModTabs {
 			tabData.accept(GodTierEquipmentModItems.SCARLETITE_PICKAXE_TIER_5.get());
 			tabData.accept(GodTierEquipmentModItems.SCARLETITE_PICKAXE_TIER_6.get());
 			tabData.accept(GodTierEquipmentModItems.SCARLETITE_PICKAXE_TIER_7.get());
-			tabData.accept(GodTierEquipmentModBlocks.SOME_MORE_BULLSHIT_BLOCK.get().asItem());
+			tabData.accept(GodTierEquipmentModBlocks.SOME_MORE_BULLSHIT.get().asItem());
 			tabData.accept(GodTierEquipmentModItems.SOME_MORE_BULLSHIT_CHUNK.get());
 			tabData.accept(GodTierEquipmentModItems.EVEN_MORE_BULLSHIT_CHUNK.get());
-			tabData.accept(GodTierEquipmentModBlocks.EVEN_MORE_BULLSHIT_BLOCK.get().asItem());
+			tabData.accept(GodTierEquipmentModBlocks.EVEN_MORE_BULLSHIT.get().asItem());
 		} else if (tabData.getTabKey() == CreativeModeTabs.NATURAL_BLOCKS) {
 			tabData.accept(GodTierEquipmentModBlocks.APPLE_PLANT.get().asItem());
 			tabData.accept(GodTierEquipmentModBlocks.GLASS_BOTTLE_PLANT.get().asItem());

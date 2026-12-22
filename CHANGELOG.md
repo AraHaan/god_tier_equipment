@@ -1,5 +1,13 @@
 # Changelog
 
+1.0.14:
+- Added support for all of 1.21, 26.1, 26.2, 26.3, and 26.4 of Minecraft on NeoForge.
+- Fixed bug where Equipping Tier 4 and Tier 5 armors did not play the Gold and Diamond Armor equip sounds from vanilla Minecraft.
+- Renamed the classes in the mod's code with ``BlockBlock`` at the end of their names to end with a single ``Block`` instead.
+  - They should still work the same in game, the fix is only for the codebase to be consistent with the vanilla Minecraft Block classnames.
+- Deprecated the ``ApplePlantBlock``, ``GoldenApplePlantBlock``, and the ``GlassBottlePlantBlock`` classes.
+  - This is because they will be moved to another mod as they are way TOO Overpowered for this mod and does not fit well with the overall theme of this mod as it is an equipment mod after all.
+
 1.0.13:
 - Fixed the logo image not loading up in the game.
 

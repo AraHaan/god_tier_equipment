@@ -15,7 +15,6 @@ import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.item.component.TooltipDisplay;
 import net.minecraft.world.item.TooltipFlag;
 import net.minecraft.world.item.ItemStack;
-import net.minecraft.world.item.Item;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.effect.MobEffects;
@@ -29,7 +28,9 @@ import java.util.function.Consumer;
 
 import com.vexamoonlight.god_tier_equipment.init.GodTierEquipmentModBlocks;
 
+@Deprecated
 public class ApplePlantBlock extends FlowerBlock implements BonemealableBlock {
+	@Deprecated
 	public ApplePlantBlock(BlockBehaviour.Properties properties) {
 		super(MobEffects.SPEED, 100, properties.mapColor(MapColor.PLANT).sound(SoundType.GRASS).instabreak().noCollision().pushReaction(PushReaction.DESTROY));
 	}
