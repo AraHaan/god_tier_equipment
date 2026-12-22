@@ -1,5 +1,8 @@
 # Changelog
 
+1.0.14:
+- Added support for all of 1.21, 26.1, 26.2, 26.3, and 26.4 of Minecraft on NeoForge.
+
 1.0.13:
 - Fixed the logo image not loading up in the game.
 
