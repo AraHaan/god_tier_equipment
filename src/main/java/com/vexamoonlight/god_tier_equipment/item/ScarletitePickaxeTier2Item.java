@@ -4,8 +4,6 @@ import com.vexamoonlight.god_tier_equipment.item.helpers.PickaxeDamageableOnCraf
 import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.item.Tier;
 import net.minecraft.world.item.Rarity;
-import net.minecraft.world.item.PickaxeItem;
-import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Item;
 
 public class ScarletitePickaxeTier2Item extends PickaxeDamageableOnCraftItem {
