@@ -4,8 +4,8 @@ import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.Block;
 
-public class SomeMoreBullshitBlockBlock extends Block {
-	public SomeMoreBullshitBlockBlock() {
+public class SomeBullshitBlock extends Block {
+	public SomeBullshitBlock() {
 		super(BlockBehaviour.Properties.of().sound(SoundType.COPPER).strength(0.2f, 10f));
 	}
 }

@@ -1,6 +1,3 @@
-/*
- *    MCreator note: This file will be REGENERATED on each build.
- */
 package com.vexamoonlight.god_tier_equipment.init;
 
 import net.neoforged.neoforge.registries.DeferredRegister;
@@ -18,7 +15,7 @@ import com.vexamoonlight.god_tier_equipment.GodTierEquipmentMod;
 public class GodTierEquipmentModItems {
 	public static final DeferredRegister.Items REGISTRY = DeferredRegister.createItems(GodTierEquipmentMod.MODID);
 	public static final DeferredItem<Item> SCARLETITE_SWORD;
-	public static final DeferredItem<Item> SCARLETITE_BLOCK;
+	public static final DeferredItem<Item> SCARLETITE;
 	public static final DeferredItem<Item> SCARLETITE_SWORD_HILT;
 	public static final DeferredItem<Item> SCARLETITE_SWORD_BLADE;
 	public static final DeferredItem<Item> SCARLETITE_INGOT;
@@ -68,7 +65,7 @@ public class GodTierEquipmentModItems {
 	public static final DeferredItem<Item> SCARLETITE_LEGGINGS_PATTERN;
 	public static final DeferredItem<Item> SCARLETITE_HELMET_PATTERN;
 	public static final DeferredItem<Item> SOME_BULLSHIT_CHUNK;
-	public static final DeferredItem<Item> SOME_BULLSHIT_BLOCK;
+	public static final DeferredItem<Item> SOME_BULLSHIT;
 	public static final DeferredItem<Item> SCARLETITE_PICKAXE_TIER_1;
 	public static final DeferredItem<Item> SCARLETITE_PICKAXE_TIER_2;
 	public static final DeferredItem<Item> SCARLETITE_PICKAXE_TIER_3;
@@ -76,16 +73,19 @@ public class GodTierEquipmentModItems {
 	public static final DeferredItem<Item> SCARLETITE_PICKAXE_TIER_5;
 	public static final DeferredItem<Item> SCARLETITE_PICKAXE_TIER_6;
 	public static final DeferredItem<Item> SCARLETITE_PICKAXE_TIER_7;
+	@Deprecated
 	public static final DeferredItem<Item> APPLE_PLANT;
+	@Deprecated
 	public static final DeferredItem<Item> GLASS_BOTTLE_PLANT;
+	@Deprecated
 	public static final DeferredItem<Item> GOLDEN_APPLE_PLANT;
-	public static final DeferredItem<Item> SOME_MORE_BULLSHIT_BLOCK;
+	public static final DeferredItem<Item> SOME_MORE_BULLSHIT;
 	public static final DeferredItem<Item> SOME_MORE_BULLSHIT_CHUNK;
 	public static final DeferredItem<Item> EVEN_MORE_BULLSHIT_CHUNK;
-	public static final DeferredItem<Item> EVEN_MORE_BULLSHIT_BLOCK;
+	public static final DeferredItem<Item> EVEN_MORE_BULLSHIT;
 	static {
 		SCARLETITE_SWORD = REGISTRY.register("scarletite_sword", ScarletiteSwordItem::new);
-		SCARLETITE_BLOCK = block(GodTierEquipmentModBlocks.SCARLETITE_BLOCK, new Item.Properties().rarity(Rarity.EPIC).fireResistant());
+		SCARLETITE = block(GodTierEquipmentModBlocks.SCARLETITE, new Item.Properties().rarity(Rarity.EPIC).fireResistant());
 		SCARLETITE_SWORD_HILT = REGISTRY.register("scarletite_sword_hilt", ScarletiteSwordHiltItem::new);
 		SCARLETITE_SWORD_BLADE = REGISTRY.register("scarletite_sword_blade", ScarletiteSwordBladeItem::new);
 		SCARLETITE_INGOT = REGISTRY.register("scarletite_ingot", ScarletiteIngotItem::new);
@@ -135,7 +135,7 @@ public class GodTierEquipmentModItems {
 		SCARLETITE_LEGGINGS_PATTERN = REGISTRY.register("scarletite_leggings_pattern", ScarletiteLeggingsPatternItem::new);
 		SCARLETITE_HELMET_PATTERN = REGISTRY.register("scarletite_helmet_pattern", ScarletiteHelmetPatternItem::new);
 		SOME_BULLSHIT_CHUNK = REGISTRY.register("some_bullshit_chunk", SomeBullshitChunkItem::new);
-		SOME_BULLSHIT_BLOCK = block(GodTierEquipmentModBlocks.SOME_BULLSHIT_BLOCK, new Item.Properties().rarity(Rarity.EPIC));
+		SOME_BULLSHIT = block(GodTierEquipmentModBlocks.SOME_BULLSHIT, new Item.Properties().rarity(Rarity.EPIC));
 		SCARLETITE_PICKAXE_TIER_1 = REGISTRY.register("scarletite_pickaxe_tier_1", ScarletitePickaxeTier1Item::new);
 		SCARLETITE_PICKAXE_TIER_2 = REGISTRY.register("scarletite_pickaxe_tier_2", ScarletitePickaxeTier2Item::new);
 		SCARLETITE_PICKAXE_TIER_3 = REGISTRY.register("scarletite_pickaxe_tier_3", ScarletitePickaxeTier3Item::new);
@@ -146,10 +146,10 @@ public class GodTierEquipmentModItems {
 		APPLE_PLANT = block(GodTierEquipmentModBlocks.APPLE_PLANT);
 		GLASS_BOTTLE_PLANT = block(GodTierEquipmentModBlocks.GLASS_BOTTLE_PLANT);
 		GOLDEN_APPLE_PLANT = block(GodTierEquipmentModBlocks.GOLDEN_APPLE_PLANT);
-		SOME_MORE_BULLSHIT_BLOCK = block(GodTierEquipmentModBlocks.SOME_MORE_BULLSHIT_BLOCK, new Item.Properties().rarity(Rarity.EPIC).fireResistant());
+		SOME_MORE_BULLSHIT = block(GodTierEquipmentModBlocks.SOME_MORE_BULLSHIT, new Item.Properties().rarity(Rarity.EPIC).fireResistant());
 		SOME_MORE_BULLSHIT_CHUNK = REGISTRY.register("some_more_bullshit_chunk", SomeMoreBullshitChunkItem::new);
 		EVEN_MORE_BULLSHIT_CHUNK = REGISTRY.register("even_more_bullshit_chunk", EvenMoreBullshitChunkItem::new);
-		EVEN_MORE_BULLSHIT_BLOCK = block(GodTierEquipmentModBlocks.EVEN_MORE_BULLSHIT_BLOCK, new Item.Properties().rarity(Rarity.EPIC).fireResistant());
+		EVEN_MORE_BULLSHIT = block(GodTierEquipmentModBlocks.EVEN_MORE_BULLSHIT, new Item.Properties().rarity(Rarity.EPIC).fireResistant());
 	}
 
 	// Start of user code block custom items

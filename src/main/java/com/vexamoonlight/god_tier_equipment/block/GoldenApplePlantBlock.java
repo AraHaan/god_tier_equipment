@@ -28,7 +28,9 @@ import net.minecraft.core.BlockPos;
 
 import java.util.List;
 
+@Deprecated
 public class GoldenApplePlantBlock extends FlowerBlock implements BonemealableBlock {
+	@Deprecated
 	public GoldenApplePlantBlock() {
 		super(MobEffects.MOVEMENT_SPEED, 100, BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).sound(SoundType.GRASS).instabreak().noCollission().pushReaction(PushReaction.DESTROY));
 	}
